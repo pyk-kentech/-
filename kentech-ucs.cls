@@ -661,7 +661,7 @@
     \vspace*{16pt}
     \begin{center}
         \fontsize{16pt}{32pt}\selectfont \textbf{\korabstractname} \\
-        \if@PDFdoc\phantomsection\fi\addcontentsline{toc}{content}{\korabstractname} % 목차(TOC)에 추가
+        \if@PDFdoc\phantomsection\fi\addcontentsline{toc}{content}{Summary (Korean)} % 목차(TOC)에 추가. 2026-11-27 학사팀: 목차의 요약(국문초록) → Summary (Korean)
         \vspace{16pt}
         \@titleKor
     \end{center}
